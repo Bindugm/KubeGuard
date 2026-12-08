@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: kubeguard-fixed:apt-CVE-2011-3374-1796230855
+          image: kubeguard-fixed:apt-CVE-2011-3374-1796720858
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
